@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bodycare Essentials ⋆. 𐙚˚࿔</title>
+
+    <style>
+        .flower-btn {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            width: 55px;
+            height: 55px;
+            background-color: #f8e8ec;
+            border: 2px solid #a77c7c;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            z-index: 1000;
+        }
+
+        .flower-btn:hover {
+            background-color: #a77c7c;
+            transform: scale(1.1) rotate(10deg);
+            color: #fff;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .product-box {
+            position: relative;
+            width: 180px;
+            height: 180px;
+            border: 2px solid #a77c7c;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .product-box img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            transition: filter 0.3s ease, transform 0.3s ease;
+        }
+
+        .product-box:hover img {
+            filter: blur(3px);
+            transform: scale(1.05);
+        }
+
+        .price-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #333;
+            font-size: 18px;
+            font-weight: bold;
+            text-shadow: 2px 2px 6px rgba(255, 255, 255, 0.7);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .product-box:hover .price-overlay {
+            opacity: 1;
+        }
+
+        .page-header {
+            text-align: center;
+            color: #6b4e4e;
+            margin-top: 80px;
+        }
+
+        .page-header h1 {
+            font-size: 50px;
+            margin-bottom: -10px;
+        }
+
+        .page-header h2 {
+            color: #8aa69b;
+            font-size: 40px;
+            margin-bottom: -5px;
+        }
+
+        .page-header p {
+            color: #a77c7c;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .tips {
+            flex: 1.2;
+            color: #7A7A73;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            max-width: 900px;
+            text-align: left;
+            line-height: 1.8;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body style="background-color: #f8e8ec; margin: 0; font-family: Georgia, 'Times New Roman', Times, serif;">
+
+    <a href="/Home/Essentials" class="flower-btn" title="Back to Home">🌸</a>
+
+    <div class="page-header">
+        <h1><i><b>𓍯𓂃Bodycare Essential𓂃 𓈒𓏸</b></i></h1>
+        <h2><i><b>Simple yet effective routine</b></i></h2>
+        <p>Gentle hands, glowing skin, grateful heart. ۶ৎ</p>
+    </div>
+
+    <div class="product-container">
+        <div class="product-box">
+            <img src="https://ever.ph/cdn/shop/files/9000015290-Bioderm-Family-Germicidal-Soap-Pink-Bloom-135g-230922_c1050e58-a8cb-446a-9fcd-8bdead825fad.jpg?v=1765085733" alt="Soap 1">
+            <div class="price-overlay">₱59</div>
+        </div>
+        <div class="product-box">
+            <img src="https://images.ctfassets.net/3vnc73o2e0fb/7j6BEsVURtctfGHlikcA5q/caa2bccbb11dd7defdb589795f4f8bc1/ohnsons-baby-bar-soap1.jpg" alt="Baby Soap">
+            <div class="price-overlay">₱60</div>
+        </div>
+        <div class="product-box">
+            <img src="https://medias.watsons.com.ph/publishing/WTCPH-50038735-front-zoom.jpg?version=1734157183" alt="Body Wash 1">
+            <div class="price-overlay">₱150</div>
+        </div>
+        <div class="product-box">
+            <img src="https://medias.watsons.com.ph/publishing/WTCPH-10088079-side-zoom.jpg?version=1720802847" alt="Body Wash 2">
+            <div class="price-overlay">₱140</div>
+        </div>
+        <div class="product-box">
+            <img src="https://medias.watsons.com.ph/publishing/WTCPH-50041830-side-zoom.jpg?version=1760457021" alt="Lotion 1">
+            <div class="price-overlay">₱470</div>
+        </div>
+        <div class="product-box">
+            <img src="https://medias.watsons.com.ph/publishing/WTCPH-10016939-front-zoom.jpg?version=1734026031" alt="Lotion 2">
+            <div class="price-overlay">₱99</div>
+        </div>
+        <div class="product-box">
+            <img src="https://foreverfilipinousa.com/cdn/shop/products/IMG_9440_1080x.jpg?v=1686787948" alt="Body Oil">
+            <div class="price-overlay">₱250</div>
+        </div>
+    </div>
+</body>
+</html>

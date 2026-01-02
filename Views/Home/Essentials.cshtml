@@ -1,0 +1,115 @@
+﻿<!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>⋆. 𐙚˚࿔ essentials 𝜗𝜚˚⋆</title>
+
+    <style>
+        .box {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            border: 2px solid #a77c7c;
+            overflow: hidden;
+            text-decoration: none;
+        }
+
+            .box img {
+                width: 100%;
+                height: 100%;
+                transition: filter 0.3s ease;
+            }
+
+        .box-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #ffffff;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+        }
+
+        .box:hover img {
+            filter: blur(3px);
+        }
+
+        .box:hover .box-text {
+            opacity: 1;
+        }
+
+        .flower-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: nowrap; 
+            margin-top: 50px;
+            overflow-x: auto; 
+        }
+    </style>
+</head>
+
+<body style="background-color:#f8e8ec">
+
+    <h1 style="
+        color: #6b4e4e;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        margin-top: 100px;
+        margin-left: 40px;
+        margin-right: 40px;
+        text-align: center;
+        font-size: 65px;">
+        <i><b>𓍯𓂃All things pretty and Essential𓂃 𓈒𓏸</b></i>
+    </h1>
+
+    <h2 style="
+        color: #8aa69b;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-align: center;
+        font-size: 50px;
+        margin-top: -25px;">
+        <i><b>Slay the day!</b></i>
+    </h2>
+
+    <p style="
+        color: #a77c7c;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        text-align: center;
+        font-size: 30px;
+        margin-top: 1px;">
+        Self-care Product Recommendations start when you tap one flower ۶ৎ
+    </p>
+
+    <div class="flower-row">
+
+        <a href="/Home/Haircare" class="box">
+            <img src="https://i.pinimg.com/736x/3f/d2/d4/3fd2d495972bc89b4754e98477ef665c.jpg" alt="Haircare">
+            <div class="box-text">Haircare</div>
+        </a>
+
+        <a href="/Home/Bodycare" class="box">
+            <img src="https://i.pinimg.com/736x/a8/c3/5f/a8c35ffb6ff97f76150c124deb6a27c0.jpg" alt="Bodycare">
+            <div class="box-text">Bodycare</div>
+        </a>
+
+        <a href="/Home/Skincare" class="box">
+            <img src="https://i.pinimg.com/736x/49/95/6a/49956a034ec0bfeec2f921b26d7eefcd.jpg" alt="Skincare">
+            <div class="box-text">Skincare</div>
+        </a>
+
+        <a href="/Home/Makeup" class="box">
+            <img src="https://i.pinimg.com/736x/f3/fa/7c/f3fa7c1d764955ae9a58f0ca1053c8a3.jpg" alt="Makeup">
+            <div class="box-text">Makeup</div>
+        </a>
+
+    </div>
+
+</body>
+</html>
+
